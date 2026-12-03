@@ -1,0 +1,8 @@
+Use the three Mini Service Desk files I provide.
+Implement only the approved Clear completed task:
+- disabled if no completed items exist,
+- removes completed items and leaves open requests intact,
+- updates the summary count immediately.
+
+Show a minimal diff and four browser tests. Do not rewrite the app,
+add localStorage, call an API, or claim the test already passed.

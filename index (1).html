@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Mini Service Desk</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main>
+    <h1>Mini Service Desk</h1>
+    <p>Track simple requests, one at a time.</p>
+    <form id="request-form">
+      <label for="request-title">Request title</label>
+      <input id="request-title" name="title" required maxlength="100">
+      <label for="request-description">Description (optional)</label>
+      <textarea id="request-description" name="description"></textarea>
+      <button type="submit">Add request</button>
+    </form>
+    <h2>Requests</h2>
+    <p id="summary" aria-live="polite">0 requests</p>
+    <button id="clear-completed" type="button" disabled>Clear completed</button>
+    <ul id="request-list"></ul>
+  </main>
+</body>
+</html>

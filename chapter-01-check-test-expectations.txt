@@ -1,0 +1,5 @@
+The test says signup failed, but the application
+opens a page asking the user to complete a profile.
+Help me determine whether the application is wrong
+or the test expects the wrong result.
+Do not change the code until we understand the cause.

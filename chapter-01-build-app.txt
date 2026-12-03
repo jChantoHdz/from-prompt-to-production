@@ -1,0 +1,14 @@
+Act as a careful web-development mentor. Help me create a small
+"Mini Service Desk" in three files: index.html, styles.css, and app.js.
+Use only HTML, CSS, and vanilla JavaScript, with no build tools or
+external dependencies.
+
+The app must let me:
+1. Add a request with a required title and optional description.
+2. See requests on the page.
+3. Mark a request as completed.
+
+Keep all data in memory for this first version; do not claim it persists
+across page reloads. Use accessible form labels and safe DOM text updates.
+Explain how to save the files in one folder and test the application
+in a browser. Do not add authentication, databases, or deployment yet.

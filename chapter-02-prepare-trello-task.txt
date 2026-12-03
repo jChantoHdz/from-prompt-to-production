@@ -1,0 +1,9 @@
+We have a small browser-only Mini Service Desk with three files:
+index.html, styles.css, and app.js. It currently adds requests,
+lists them, and marks them complete. Data is in memory.
+
+Prepare one bounded Trello task for "Clear completed requests".
+Include user-visible behavior, at most five acceptance criteria,
+files likely to change, explicit exclusions, and a manual browser
+verification checklist. Do not claim the change is implemented.
+Do not add a backend, authentication, or deployment.

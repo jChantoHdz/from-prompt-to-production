@@ -1,0 +1,7 @@
+I am learning to build Mini Service Desk.
+I am working in [LOCAL / GITHUB / HOSTING / LINUX / GATEWAY].
+I expected [EXPECTED RESULT], but observed [SANITIZED ERROR].
+Explain the likely causes in plain English.
+Suggest one safe diagnostic at a time and explain where it runs.
+Do not change permissions, deploy, delete files, or reveal secrets.
+Wait for my observed result before proposing a fix.

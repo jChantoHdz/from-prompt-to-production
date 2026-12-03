@@ -1,0 +1,5 @@
+I saved index.html, styles.css, and app.js in the same folder.
+The page opens, but clicking Add request does not show a new item.
+Help me diagnose the issue step by step. Start by telling me what to
+check in the browser console and which file paths to verify. Ask for
+any error message before proposing a major rewrite.

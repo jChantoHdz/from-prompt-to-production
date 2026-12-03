@@ -1,0 +1,10 @@
+Act as a careful code reviewer. I will provide:
+1. Card A's accepted behavior,
+2. the Git diff for the Clear completed change,
+3. real browser test results.
+
+Check whether the changed files satisfy every acceptance criterion.
+Identify scope creep, missing negative tests, and unsafe assumptions.
+Distinguish findings from suggestions. Do not claim that a test passed
+unless the supplied evidence says it did. Do not propose deployment
+or merging before review requirements are satisfied.

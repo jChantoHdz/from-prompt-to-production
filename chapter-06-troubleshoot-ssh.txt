@@ -1,0 +1,9 @@
+I am troubleshooting an authorized Linux lab server.
+My approved read-only command was [COMMAND].
+The sanitized error was [ERROR].
+
+Explain likely causes in order of safety. Begin with network
+reachability, host identity, permissions, and command availability.
+Do not propose disabling SSH verification, exposing private keys,
+changing production configurations, or running destructive commands.
+Clearly distinguish diagnostics from changes.

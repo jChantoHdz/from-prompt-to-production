@@ -1,0 +1,18 @@
+Use the connected Gateway tool only for my owned educational
+server, shown in this book as Lab Server (fictional label).
+Before a real execution, I will privately substitute the exact
+registered host label and confirm read-only authorization.
+
+First confirm that this exact host exists and is available.
+Then run only these commands, if supported and authorized:
+id -un
+uname -s
+date -u
+
+Do not use sudo, modify files, install packages, restart services,
+run CI, deploy anything, or access other hosts.
+
+Report the actual job ID if returned, the permitted host label,
+the executed commands, terminal status, exit code, sanitized
+output and any limitation. If access is unavailable, stop
+and report the exact blocker rather than guessing.

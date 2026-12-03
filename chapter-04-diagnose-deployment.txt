@@ -1,0 +1,10 @@
+I am uploading a three-file static site to a Cloudflare Pages
+educational project. The selected files are index.html,
+styles.css, and app.js.
+
+Actual observed problem: [PASTE THE ERROR OR SYMPTOM].
+
+Help me check the deployment status, root file placement,
+case-sensitive filenames and browser console/network messages.
+Do not assume success, ask for secrets, or change production
+resources. Distinguish a failed upload from a broken browser app.
